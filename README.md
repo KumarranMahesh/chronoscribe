@@ -193,7 +193,6 @@ chronoscribe/
 ├── README.md                 # You are here
 ├── LICENSE                   # MIT License
 ├── requirements.txt          # Python dependencies
-├── CITATION.cff              # Machine-readable citation
 │
 ├── src/                      # ★ Main source code
 │   ├── config.py             # Centralised configuration
@@ -264,22 +263,6 @@ chronoscribe/
 
 - **Dr. Gregory Heyworth** — Project advisor, domain expertise in manuscript recovery and multispectral imaging
 - **Prof. Ekta Vats** — Guidance and academic mentorship
-
----
-
-## Citation
-
-If you use ChronoScribe in your research, please cite:
-
-```bibtex
-@software{mahesh2026chronoscribe,
-  author    = {Mahesh, Kumarran},
-  title     = {ChronoScribe: AI-Aided Palimpsest Layer Separation},
-  year      = {2026},
-  url       = {https://github.com/KumarranMahesh/chronoscribe},
-  license   = {MIT}
-}
-```
 
 ---
 
