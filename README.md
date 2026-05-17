@@ -270,4 +270,3 @@ chronoscribe/
 
 This project is licensed under the [MIT License](LICENSE).
 
-<p align="center"><i>Built for digital humanities research</i></p>
