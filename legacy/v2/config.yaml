@@ -1,0 +1,22 @@
+# ============================================================================
+# ChronoScribe V2 — Configuration File
+# ============================================================================
+# Edit this file to configure paths and training parameters.
+# CLI arguments (e.g. --data-root) always override values in this file.
+# ============================================================================
+
+# ---------- Paths ----------
+# Path to the root folder containing Dante_* folio directories.
+# Change this when running on a different machine.
+data_root: "C:\\Dante Palimpsest for Kumarran"
+
+# ---------- Training Hyperparameters ----------
+patch_size: 256
+patch_stride: 128
+epochs: 300
+learning_rate: 0.001
+grad_accum_steps: 4
+checkpoint_every: 10
+
+# ---------- Inference ----------
+inference_stride: 32

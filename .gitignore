@@ -1,0 +1,73 @@
+# =============================================================================
+# ChronoScribe — .gitignore
+# =============================================================================
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ---- Data & Large Files ----
+# MSI dataset (not distributed — too large)
+data/
+
+# Model checkpoints (~370MB each)
+checkpoints/
+*.pth
+
+# Generated targets (TIFF images)
+targets/
+*.tif
+*.tiff
+
+# Results & outputs
+results/
+batch_results*/
+high_quality_exports/
+
+# ---- Legacy working directories (local dev only) ----
+ChronoScribe_V2/
+ChronoScribe_V3/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- IDEs ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- Virtual environments ----
+venv/
+.env/
+.venv/
+env/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Misc ----
+*.log
+*.bak
+_diag*
+
+# ---- Root-level legacy scripts (relocated to legacy/v1/) ----
+/model.py
+/dante_loader.py
+/metadata_parser.py
+/train_dante_separation.py
+/train_dante_reconstruction.py
+/batch_process_all.py
+/generate_pca.py
+/export_script.py
+/validate_dataset.py
+/debug_setup.py

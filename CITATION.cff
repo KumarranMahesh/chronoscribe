@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "ChronoScribe: AI-Aided Palimpsest Layer Separation"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - given-names: Kumarran
+    family-names: Mahesh
+    orcid: ""
+  - given-names: Gregory
+    family-names: Heyworth
+    name-suffix: Dr.
+    affiliation: "Advisor"
+repository-code: "https://github.com/KumarranMahesh/chronoscribe"
+license: MIT
+keywords:
+  - palimpsest
+  - multispectral imaging
+  - deep learning
+  - text separation
+  - digital humanities
+  - computer vision
+  - U-Net
